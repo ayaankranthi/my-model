@@ -25,9 +25,10 @@ python model.py
 ## importent
 this is a work-in-progress
 
-## database (XXXXXS)
+## database
 ```text
 cat - cat images
 dog - dog images
 horse - horse images
 ```
+## made with codex
