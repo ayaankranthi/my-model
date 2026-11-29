@@ -1,4 +1,10 @@
 import numpy
 
 class model:
-    pass
+    def neuron(inputs: list[float], ws: list[float]):
+        inputs = numpy.array(inputs)
+        ws = numpy.array(ws)
+        output = ws * inputs
+        return output
+    def neural_net():
+        pass
