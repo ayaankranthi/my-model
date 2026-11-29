@@ -23,7 +23,7 @@ python model.py
 ```
 
 ## importent
-this is a work-in-progress
+this is a work-in-progress and I will be back by Dec 1 2026 to do more work on this
 
 ## database
 ```text
