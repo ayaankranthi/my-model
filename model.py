@@ -1,6 +1,5 @@
 import numpy
 
-
 class model:
     whs = [
         [4.6, 5.8, 3.0, 4.8, 2.5, 3.3],
@@ -9,12 +8,13 @@ class model:
     ]
     @staticmethod
     def neuron(inputs: list[float], ws: list[float]) -> float:
-        """Return the weighted sum for one neuron."""
         inputs_array = numpy.asarray(inputs, dtype=float)
         weights_array = numpy.asarray(ws, dtype=float)
         return float(numpy.dot(inputs_array, weights_array))
 
     @staticmethod
-    def neural_net(seeds: list(float), input_layer_neurons = 3, hedden_layer_neurons = 2, output_layer_neurons = 1) -> list(float):
+    def neural_net(self, seeds: list(float), input_layer_neurons = 3, hedden_layer_neurons = 2, output_layer_neurons = 1) -> list(float):
+        whs = self.whs
         for i in range(len(whs[0]), 0, 2):
             print(i)
+model.neural_net(seeds=[2.5, 6.5, 5.5, 3.4, 5.4, 2.3])
