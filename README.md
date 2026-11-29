@@ -2,7 +2,7 @@
 
 A minimal NumPy-only classification project that trains a perceptron on a small built-in dataset.
 
-## clone4
+## clone
 
 ```bash
 git clone https://github.com/ayaankranthi/my-model
@@ -21,8 +21,6 @@ pip install -r requirements.txt
 ```bash
 python model.py
 ```
-
-The script prints training accuracy and predictions.
 
 ## Plan
 
