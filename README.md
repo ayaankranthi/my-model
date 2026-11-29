@@ -26,6 +26,8 @@ python model.py
 this is a work-in-progress
 
 ## database (XXXXXS)
+```text
 cat - cat images
 dog - dog images
 horse - horse images
+```
