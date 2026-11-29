@@ -28,4 +28,4 @@ The script prints training accuracy and predictions.
 
 
 ## importent
-## this is a work-in-progress
+this is a work-in-progress
