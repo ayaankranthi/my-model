@@ -13,7 +13,7 @@ class model:
         return float(numpy.dot(inputs_array, weights_array))
 
     @staticmethod
-    def neural_net(seeds: list(float), input_layer_neurons = 3, hedden_layer_neurons = 2, output_layer_neurons = 1, self) -> list(float):
+    def neural_net(seeds: list[float], input_layer_neurons = 3, hedden_layer_neurons = 2, output_layer_neurons = 1, self) -> list(float):
         whs = self.whs
         for li in range(len(whs)):
             for i in range(0, len(whs[li]), 2):
