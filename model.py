@@ -12,7 +12,7 @@ class Model:
         weights_array = numpy.asarray(ws, dtype=float)
         return float(numpy.dot(inputs_array, weights_array))
 
-    def neural_net(self, seeds: list[float], layer_neurons_at_inputs: int) -> list[float]:
+    def neural_net(self, seeds: list[float], lani: int) -> list[float]:
         params = self.weights
         for li in range(len(params)):
             for i in range(0, len(params[li]), 2):
@@ -21,4 +21,4 @@ class Model:
 
 if __name__ == "__main__":
     model = Model()
-    model.neural_net(seeds=[2.5, 6.5, 5.5, 3.4, 5.4, 2.3])
+    model.neural_net(seeds=[2.5, 6.5, 5.5, 3.4, 5.4, 2.3], lani=3)
