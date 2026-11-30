@@ -31,4 +31,5 @@ cat - cat images
 dog - dog images
 horse - horse images
 ```
-## made with codex
+## only human
+lots of people have switched to using AI but I have not
