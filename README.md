@@ -1,8 +1,8 @@
-# Iris ML Model
+# ML Model
 
 A minimal NumPy-only classification project that trains a perceptron on a small built-in dataset.
 
-## clone4
+## clone
 
 ```bash
 git clone https://github.com/ayaankranthi/my-model
@@ -22,16 +22,13 @@ pip install -r requirements.txt
 python model.py
 ```
 
-The script prints training accuracy and predictions.
-
-## Plan
-
-1. Establish a reproducible baseline model.
-2. Add tests and a separate data/training pipeline.
-3. Track experiments and metrics.
-4. Save and load trained model artifacts.
-5. Add an inference API or command-line interface.
-
-
 ## importent
 this is a work-in-progress
+
+## database
+```text
+cat - cat images
+dog - dog images
+horse - horse images
+```
+## made with codex
