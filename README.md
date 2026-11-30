@@ -7,6 +7,14 @@ A minimal NumPy-only classification project that trains a perceptron on a small 
 ```bash
 git clone https://github.com/ayaankranthi/my-model
 ```
+```bash
+pwd
+```
+if this returns 'Users/your-user/my-model' on mac and linux or 'c:/Users/your-user/my-model' on windows then it is done
+if not then
+```bash
+cd path-to-model
+```
 
 ## Setup
 
