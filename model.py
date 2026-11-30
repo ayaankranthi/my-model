@@ -18,4 +18,6 @@ class model:
         for i in range(len(whs[0]), 0, 2):
             w1 = whs[0][i - 1]
             w2 = whs[0][i]
-model.neural_net(seeds=[2.5, 6.5, 5.5, 3.4, 5.4, 2.3])
+
+if __name__ == "__main__":
+    model.neural_net(seeds=[2.5, 6.5, 5.5, 3.4, 5.4, 2.3])
