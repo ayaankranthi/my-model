@@ -16,5 +16,6 @@ class model:
     def neural_net(self, seeds: list(float), input_layer_neurons = 3, hedden_layer_neurons = 2, output_layer_neurons = 1) -> list(float):
         whs = self.whs
         for i in range(len(whs[0]), 0, 2):
-            print(i)
+            w1 = whs[0][i - 1]
+            w2 = whs[0][i]
 model.neural_net(seeds=[2.5, 6.5, 5.5, 3.4, 5.4, 2.3])
